@@ -4,3 +4,27 @@
 
 __pycache__
 .vscode
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+*.pytest_cache/
+.mypy_cache/
+.pytype/
+.coverage
+htmlcov/
+.dist/
+build/
+dist/
+.eggs/
+*.egg-info/
+
+# OS/Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Streamlit
+.streamlit/

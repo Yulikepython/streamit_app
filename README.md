@@ -39,3 +39,15 @@ streamlit run app/main.py
 
 - OpenAI や他 LLM への接続は `app/services/ai_client.py` の `AIClient` 実装を差し替え。
 - チャット UI の見た目・入出力形式は `app/main.py` を編集。
+
+## 貢献 (Contributing)
+
+貢献いただける場合は、`CONTRIBUTING.md` と `CODE_OF_CONDUCT.md` をご確認ください。Issue/PR テンプレートも用意しています。
+
+## セキュリティ
+
+脆弱性の報告手順は `SECURITY.md` を参照してください。公開 Issue で機密情報を共有しないでください。
+
+## ライセンス
+
+本プロジェクトは MIT License です。詳細は `LICENSE` を参照してください。
